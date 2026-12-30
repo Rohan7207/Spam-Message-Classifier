@@ -110,6 +110,12 @@ The evaluation uses a stratified training and testing split. The TF-IDF vocabula
 
 **Note:** These scores represent performance on the respective held-out test datasets. They do not guarantee identical performance on every real-world message or email.
 
+### Confusion Matrix — SMS Classifier
+
+The confusion matrix illustrates the performance of the SMS spam classifier by comparing actual labels with predicted labels.
+
+![SMS Spam Classifier Confusion Matrix](outputs/confusion_matrix.png)
+
 ## Project Structure
 
 ```text
