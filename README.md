@@ -16,6 +16,28 @@ The application provides separate detection systems for SMS messages and emails 
 - **Example Inputs:** Allows users to test the classifiers with sample messages.
 - **Clear Functionality:** Makes it easy to reset the input and results.
 
+## Application Screenshots
+
+### Email Spam Detection
+
+**Spam Email**
+
+![Email Spam Detection](screenshots/email-spam.png)
+
+**Legitimate Email (Ham)**
+
+![Email Ham Detection](screenshots/email-ham.png)
+
+### SMS Spam Detection
+
+**Spam SMS**
+
+![SMS Spam Detection](screenshots/sms-spam.png)
+
+**Legitimate SMS (Ham)**
+
+![SMS Ham Detection](screenshots/sms-ham.png)
+
 ## Technologies Used
 
 - Python
